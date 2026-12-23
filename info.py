@@ -7,5 +7,5 @@ ADMIN_USERNAME = "your_username"  # Telegram username, without @
 PLANS = {
     "monthly":   {"name": "1 Month",  "price": 49},
     "quarterly": {"name": "3 Months", "price": 129},
-    "yearly":    {"name": "1 Year",   "price": 449},
+    "yearly":    {"name": "1 Year",   "price": 199},
 }
